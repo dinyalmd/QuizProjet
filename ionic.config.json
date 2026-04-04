@@ -1,0 +1,7 @@
+{
+  "name": "QuizCulture",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
