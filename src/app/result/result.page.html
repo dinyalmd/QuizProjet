@@ -1,0 +1,28 @@
+<ion-content class="ion-padding">
+  <div class="container">
+
+    <div class="emoji">{{ emoji }}</div>
+
+    <h1 class="score">{{ score }} / {{ total }}</h1>
+    <p class="pourcentage">{{ pourcentage }}% de bonnes réponses</p>
+
+    <div class="message-card">
+      <p>{{ message }}</p>
+    </div>
+
+    <div class="bars">
+      <div class="bar-label">
+        <span>Résultat</span>
+        <span>{{ pourcentage }}%</span>
+      </div>
+      <div class="bar-bg">
+        <div class="bar-fill" [style.width.%]="pourcentage"></div>
+      </div>
+    </div>
+
+    <ion-button expand="block" routerLink="/home" class="restart-btn">
+      Rejouer 🔄
+    </ion-button>
+
+  </div>
+</ion-content>

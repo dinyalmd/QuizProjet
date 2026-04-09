@@ -1,20 +1,30 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
+<ion-content class="ion-padding" [fullscreen]="true">
+  <div class="container">
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+    <div class="logo">🧠</div>
+    <h1>Quiz Culture<br><span>Générale</span></h1>
+    <p class="subtitle">Teste tes connaissances sur le monde !</p>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <div class="stats-card">
+      <div class="stat">
+        <span class="stat-num">8</span>
+        <span class="stat-label">Questions</span>
+      </div>
+      <div class="divider"></div>
+      <div class="stat">
+        <span class="stat-num">4</span>
+        <span class="stat-label">Thèmes</span>
+      </div>
+      <div class="divider"></div>
+      <div class="stat">
+        <span class="stat-num">⭐</span>
+        <span class="stat-label">Score</span>
+      </div>
+    </div>
+
+    <ion-button expand="block" routerLink="/quiz" class="start-btn">
+      Commencer le Quiz →
+    </ion-button>
+
   </div>
 </ion-content>

@@ -1,0 +1,41 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Culture Générale</ion-title>
+    <ion-badge slot="end" style="margin-right:16px; font-size:14px;">
+      {{ score }} pts
+    </ion-badge>
+  </ion-toolbar>
+  <ion-progress-bar [value]="progression" color="light"></ion-progress-bar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <p class="question-num">Question {{ index + 1 }} / {{ questions.length }}</p>
+
+  <h2 class="question-text">{{ question.texte }}</h2>
+
+  <ion-list lines="none">
+    <ion-item
+      *ngFor="let opt of question.options; let i = index"
+      button
+      [color]="getCouleur(i)"
+      (click)="choisir(i)"
+      class="option-item">
+      <ion-label class="ion-text-wrap">{{ opt }}</ion-label>
+    </ion-item>
+  </ion-list>
+
+  <div class="feedback" *ngIf="repondu">
+    <span *ngIf="selected === question.reponse">✅ Bonne réponse !</span>
+    <span *ngIf="selected !== question.reponse">
+      ❌ La bonne réponse était : {{ question.options[question.reponse] }}
+    </span>
+  </div>
+
+  <ion-button
+    *ngIf="repondu"
+    expand="block"
+    (click)="suivant()"
+    class="next-btn">
+    {{ index + 1 < questions.length ? 'Question suivante →' : 'Voir le résultat →' }}
+  </ion-button>
+</ion-content>

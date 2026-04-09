@@ -1,0 +1,63 @@
+ion-content {
+  --background: #1a1a2e;
+}
+
+ion-toolbar {
+  --background: #16213e;
+  --color: #f0e6ff;
+}
+
+.question-num {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.question-text {
+  color: #f0e6ff;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+ion-list {
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-item {
+  --background: rgba(255, 255, 255, 0.06);
+  --color: #e2d4ff;
+  --border-radius: 12px;
+  --padding-start: 18px;
+  --padding-end: 18px;
+  --padding-top: 14px;
+  --padding-bottom: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+.feedback {
+  margin-top: 20px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.06);
+  color: #f0e6ff;
+  text-align: center;
+}
+
+.next-btn {
+  --background: #7c3aed;
+  --border-radius: 12px;
+  margin-top: 24px;
+  font-size: 16px;
+  font-weight: 600;
+}
